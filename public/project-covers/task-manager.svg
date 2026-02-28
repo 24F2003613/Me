@@ -1,0 +1,21 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="0" x2="1160" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E3041"/>
+      <stop offset="1" stop-color="#293050"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect x="70" y="62" width="1060" height="596" rx="30" fill="#0E1C2C" fill-opacity="0.72" stroke="#6CD9FF" stroke-opacity="0.34"/>
+  <rect x="160" y="170" width="280" height="420" rx="18" fill="#152C42"/>
+  <rect x="470" y="170" width="280" height="420" rx="18" fill="#1B3150"/>
+  <rect x="780" y="170" width="260" height="420" rx="18" fill="#1F2D56"/>
+  <rect x="195" y="230" width="205" height="18" rx="9" fill="#7AD8FF"/>
+  <rect x="195" y="280" width="170" height="18" rx="9" fill="#89F0E7"/>
+  <rect x="505" y="230" width="210" height="18" rx="9" fill="#8DB4FF"/>
+  <rect x="505" y="280" width="160" height="18" rx="9" fill="#9CE7FF"/>
+  <rect x="815" y="230" width="185" height="18" rx="9" fill="#B9AEFF"/>
+  <rect x="815" y="280" width="150" height="18" rx="9" fill="#9ADCF8"/>
+  <text x="120" y="140" fill="#E9F7FF" font-size="52" font-family="Sora, Arial" font-weight="700">Task Manager</text>
+  <text x="120" y="640" fill="#ABD2E9" font-size="24" font-family="Manrope, Arial">Workflow planning and execution tracking</text>
+</svg>

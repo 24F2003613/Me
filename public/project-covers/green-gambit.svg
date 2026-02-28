@@ -1,0 +1,20 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D2A23"/>
+      <stop offset="1" stop-color="#183B5A"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(830 190) rotate(90) scale(210 290)">
+      <stop stop-color="#6AF0C4"/>
+      <stop offset="1" stop-color="#6AF0C4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect x="60" y="58" width="1080" height="604" rx="32" fill="#0E1F29" fill-opacity="0.72" stroke="#67EFD1" stroke-opacity="0.35"/>
+  <path d="M120 520C230 470 380 560 500 500C620 440 735 290 860 330C1000 376 1050 470 1080 520" stroke="#57E8BC" stroke-width="8" stroke-linecap="round"/>
+  <path d="M130 438C250 390 370 435 490 380C630 315 720 200 840 228C970 258 1050 350 1080 402" stroke="#66C9FF" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 16"/>
+  <circle cx="830" cy="190" r="210" fill="url(#orb)"/>
+  <circle cx="355" cy="290" r="94" fill="#6AF0C4" fill-opacity="0.14"/>
+  <text x="120" y="164" fill="#CCFFF0" font-size="56" font-family="Sora, Arial" font-weight="700">Green Gambit</text>
+  <text x="120" y="214" fill="#8BD9F7" font-size="24" font-family="Manrope, Arial">Environmental data intelligence</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="0" x2="1090" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A203A"/>
+      <stop offset="1" stop-color="#113C3F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect x="80" y="70" width="1040" height="580" rx="30" fill="#0D1625" fill-opacity="0.72" stroke="#6FF1DA" stroke-opacity="0.3"/>
+  <path d="M280 520L390 430L500 460L610 330L720 370L850 250L980 300" stroke="#68FFDB" stroke-width="9" stroke-linecap="round"/>
+  <path d="M280 560L390 510L500 530L610 470L720 490L850 430L980 450" stroke="#6DBDFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 12"/>
+  <circle cx="850" cy="250" r="15" fill="#9DFFF3"/>
+  <circle cx="980" cy="300" r="15" fill="#9DFFF3"/>
+  <text x="120" y="164" fill="#E9FFF8" font-size="54" font-family="Sora, Arial" font-weight="700">Energy Optimizer</text>
+  <text x="120" y="214" fill="#A8D4FF" font-size="24" font-family="Manrope, Arial">Usage analysis and smart recommendations</text>
+</svg>

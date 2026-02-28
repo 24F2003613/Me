@@ -1,0 +1,20 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#123147"/>
+      <stop offset="1" stop-color="#1A2A3D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect x="86" y="74" width="1028" height="572" rx="30" fill="#0E1A28" fill-opacity="0.78" stroke="#7AD7FF" stroke-opacity="0.32"/>
+  <circle cx="350" cy="330" r="150" fill="#6DD9FF" fill-opacity="0.18"/>
+  <circle cx="350" cy="330" r="104" stroke="#9BE7FF" stroke-width="4"/>
+  <circle cx="330" cy="290" r="12" fill="#A7F3FF"/>
+  <circle cx="390" cy="348" r="10" fill="#8FE4FF"/>
+  <circle cx="294" cy="360" r="8" fill="#7FD1FF"/>
+  <rect x="610" y="190" width="420" height="88" rx="14" fill="#1B3553"/>
+  <rect x="610" y="300" width="420" height="88" rx="14" fill="#213E5C"/>
+  <rect x="610" y="410" width="420" height="88" rx="14" fill="#1D364E"/>
+  <text x="130" y="150" fill="#EAF6FF" font-size="50" font-family="Sora, Arial" font-weight="700">Microplastic Detection</text>
+  <text x="130" y="610" fill="#A8CBE3" font-size="24" font-family="Manrope, Arial">Raspberry Pi optical pipeline + ML classification</text>
+</svg>

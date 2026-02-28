@@ -1,0 +1,16 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102A3D"/>
+      <stop offset="1" stop-color="#203744"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#g)"/>
+  <rect x="90" y="80" width="1020" height="560" rx="28" fill="#0F1B2A" fill-opacity="0.78" stroke="#7AD1FF" stroke-opacity="0.3"/>
+  <circle cx="500" cy="430" r="120" fill="#5BC8FF" fill-opacity="0.16"/>
+  <rect x="560" y="260" width="80" height="180" rx="20" fill="#8DEBFF"/>
+  <circle cx="480" cy="500" r="52" fill="#8BC3FF"/>
+  <circle cx="720" cy="500" r="52" fill="#8BC3FF"/>
+  <text x="140" y="160" fill="#EAF7FF" font-size="52" font-family="Sora, Arial" font-weight="700">Self-Balancing Robot</text>
+  <text x="140" y="206" fill="#9CC9E8" font-size="24" font-family="Manrope, Arial">Hardware control + embedded intelligence</text>
+</svg>

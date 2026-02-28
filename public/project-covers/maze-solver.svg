@@ -1,0 +1,16 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#15273F"/>
+      <stop offset="1" stop-color="#1E3542"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect x="78" y="70" width="1044" height="580" rx="30" fill="#101A2A" fill-opacity="0.76" stroke="#7ACDFF" stroke-opacity="0.32"/>
+  <path d="M200 180H450V250H320V340H560V420H430V510H700" stroke="#98D8FF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M760 210H980V520H840V380H700" stroke="#77F0D8" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="700" cy="510" r="30" fill="#90FFEA"/>
+  <rect x="170" y="500" width="78" height="56" rx="14" fill="#8EBBFF"/>
+  <text x="130" y="150" fill="#EAF5FF" font-size="52" font-family="Sora, Arial" font-weight="700">Maze Solver Robot</text>
+  <text x="130" y="612" fill="#A9CBE8" font-size="24" font-family="Manrope, Arial">Sensor-driven autonomous path decisions</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="20" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#241E46"/>
+      <stop offset="1" stop-color="#263B44"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect x="80" y="72" width="1040" height="576" rx="30" fill="#0F1428" fill-opacity="0.78" stroke="#9CA7FF" stroke-opacity="0.32"/>
+  <rect x="180" y="410" width="520" height="96" rx="24" fill="#22375B"/>
+  <circle cx="250" cy="528" r="44" fill="#90AFFF"/>
+  <circle cx="540" cy="528" r="44" fill="#90AFFF"/>
+  <rect x="580" y="300" width="44" height="140" rx="16" fill="#8FF0E7"/>
+  <rect x="610" y="262" width="130" height="30" rx="12" fill="#8FF0E7"/>
+  <path d="M770 220H1040V290H920V360H1060V440H880" stroke="#8FC9FF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="130" y="150" fill="#ECEFFF" font-size="52" font-family="Sora, Arial" font-weight="700">Rover - SPROS'26</text>
+  <text x="130" y="610" fill="#B2C8E8" font-size="24" font-family="Manrope, Arial">Arm simulation and telemetry communication systems</text>
+</svg>
